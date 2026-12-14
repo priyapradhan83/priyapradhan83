@@ -6,7 +6,7 @@ I spent 5 years building and running physics-based radar simulations for U.S. Ar
 
 **🔭 Featured project**
 - **EV Charging Optimization**: forecast day-ahead electricity prices with gradient boosting and a PyTorch MLP, then fed the forecasts into an EV2Gym charging scheduler. The result was **30% lower charging cost** than baseline, closing **76% of the gap** to the perfect-foresight optimum. *(2-person team, Columbia)*
-- - **[NYC Rideshare Pricing](https://github.com/jakegro/EDAV-Project-NYCRideSharePricing)** *(team project, R)*: exploratory analysis and visualization of NYC ride-share pricing. I built the geographic heatmap mapping pricing patterns across NYC.
+- **[NYC Rideshare Pricing](https://github.com/jakegro/EDAV-Project-NYCRideSharePricing)** *(team project, R)*: exploratory analysis and visualization of NYC ride-share pricing. I built the geographic heatmap mapping pricing patterns across NYC.
 
 **🛠️ Tools**
 Python (Pandas, NumPy, scikit-learn, PyTorch) · MATLAB · R · SQL · Git · Google Cloud (Vertex AI) · Simulation & FEA
